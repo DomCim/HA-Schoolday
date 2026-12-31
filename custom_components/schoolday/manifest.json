@@ -1,6 +1,7 @@
 {
   "domain": "schoolday",
   "name": "Schoolday",
+  "categories": ["productivity_information.calendars_todos"],
   "codeowners": ["@DomCim"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
@@ -9,5 +10,5 @@
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/DomCim/HA-Schoolday/issues",
   "single_config_entry": true,
-  "version": "0.21.0"
+  "version": "0.21.1"
 }

@@ -5,6 +5,12 @@ version you are updating to; the [manual](https://domcim.github.io/HA-Schoolday/
 details. Releases before 0.14.0 are listed on
 [GitHub](https://github.com/DomCim/HA-Schoolday/releases).
 
+## 0.21.1
+
+Schoolday now has a category, **Calendars & to-dos**, so it shows up when you filter the
+Home Assistant Marketplace by category. Nothing else changes, and there is nothing you
+have to do.
+
 ## 0.21.0
 
 ### Lessons that take turns
